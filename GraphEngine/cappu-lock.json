@@ -1,0 +1,1134 @@
+{
+  "version": 2,
+  "roots": {
+    "api": {},
+    "implementation": {
+      "guru.nidi:graphviz-java": "0.2.2",
+      "com.google.guava:guava": "24.0-jre",
+      "org.danilopianini:gson-extras": "0.2.1",
+      "org.sdmlib:SDMLib": "2.2.1092",
+      "de.uniks:NetworkParser": "4.6.1013",
+      "com.google.code.gson:gson": "2.14.0"
+    },
+    "annotationProcessor": {},
+    "testImplementation": {
+      "junit:junit": "4.12",
+      "org.slf4j:slf4j-simple": "1.7.25"
+    }
+  },
+  "packages": [
+    {
+      "coordinates": {
+        "groupId": "guru.nidi",
+        "artifactId": "graphviz-java",
+        "version": "0.2.2"
+      },
+      "source": "https://repo.maven.apache.org/maven2",
+      "sha256": "81e34f323cf2707625f5b0ba40b77c30360d831bd28a41ba7ef7ba0cdf4d8453",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    },
+    {
+      "coordinates": {
+        "groupId": "com.google.guava",
+        "artifactId": "guava",
+        "version": "24.0-jre"
+      },
+      "source": "https://repo.maven.apache.org/maven2",
+      "sha256": "e0274470b16ba1154e926b5f54ef8ae159197fbc356406bda9b261ba67e3e599",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    },
+    {
+      "coordinates": {
+        "groupId": "org.danilopianini",
+        "artifactId": "gson-extras",
+        "version": "0.2.1"
+      },
+      "source": "https://repo.maven.apache.org/maven2",
+      "sha256": "6db8da01a3f2ea0d975347deb1e437fc6472d28c5f929361245d32a74c2628bf",
+      "licenses": [
+        {
+          "name": "Apache License 2.0",
+          "url": "https://raw.githubusercontent.com/DanySK/gson-extras/master/LICENSE"
+        }
+      ]
+    },
+    {
+      "coordinates": {
+        "groupId": "org.sdmlib",
+        "artifactId": "SDMLib",
+        "version": "2.2.1092"
+      },
+      "source": "https://repo.maven.apache.org/maven2",
+      "sha256": "e22023b4839c7f4324943794e15c2335773c134736f29cc5a92d141adec4f761",
+      "licenses": [
+        {
+          "name": "The MIT License (MIT)",
+          "url": "http://opensource.org/licenses/MIT"
+        }
+      ]
+    },
+    {
+      "coordinates": {
+        "groupId": "de.uniks",
+        "artifactId": "NetworkParser",
+        "version": "4.6.1013"
+      },
+      "source": "https://repo.maven.apache.org/maven2",
+      "sha256": "5b67e458461207f976d3a2ca18a445e9298797beb79809ed7f8d347c2c325720",
+      "licenses": [
+        {
+          "name": "Licensed under the MIT",
+          "url": "https://opensource.org/licenses/MIT"
+        }
+      ]
+    },
+    {
+      "coordinates": {
+        "groupId": "com.google.code.gson",
+        "artifactId": "gson",
+        "version": "2.14.0"
+      },
+      "source": "https://repo.maven.apache.org/maven2",
+      "sha256": "2cbd119bf1961c28788310963dc80ba65f58cdeec1dd139c8bdb1240faa2c36f",
+      "licenses": [
+        {
+          "name": "Apache-2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    },
+    {
+      "coordinates": {
+        "groupId": "guru.nidi",
+        "artifactId": "code-assert",
+        "version": "0.0.13"
+      },
+      "source": "https://repo.maven.apache.org/maven2",
+      "sha256": "54338cb19738e25cc7ee5cd94f127c1b8a8bb20b51713f3e6dd8aba92fd3c1aa",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    },
+    {
+      "coordinates": {
+        "groupId": "org.apache.xmlgraphics",
+        "artifactId": "batik-rasterizer",
+        "version": "1.9"
+      },
+      "source": "https://repo.maven.apache.org/maven2",
+      "sha256": "19ae44cd14bb4db73dc3a638dacd5d1be409529aece49a71e5af09cd712adb95",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    },
+    {
+      "coordinates": {
+        "groupId": "org.apache.xmlgraphics",
+        "artifactId": "batik-codec",
+        "version": "1.9"
+      },
+      "source": "https://repo.maven.apache.org/maven2",
+      "sha256": "fea612f46d24c7da0b793fd593cab9dfe834d2e91f6be1a122362a8e2f7c498d",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    },
+    {
+      "coordinates": {
+        "groupId": "org.apache.xmlgraphics",
+        "artifactId": "xmlgraphics-commons",
+        "version": "2.2"
+      },
+      "source": "https://repo.maven.apache.org/maven2",
+      "sha256": "116855779ca21dcbf0d14c2f5ab6cd3db0d6f55a3393f8d422ef44ecfc87b7d7",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    },
+    {
+      "coordinates": {
+        "groupId": "com.eclipsesource.j2v8",
+        "artifactId": "j2v8_macosx_x86_64",
+        "version": "4.6.0"
+      },
+      "source": "https://repo.maven.apache.org/maven2",
+      "sha256": "7d944fb89aa16ac50edc1914307cfba9af41f8cfd2882a00bdafe837f08404ab",
+      "licenses": [
+        {
+          "name": "Eclipse Public License - v 1.0",
+          "url": "https://www.eclipse.org/legal/epl-v10.html"
+        }
+      ]
+    },
+    {
+      "coordinates": {
+        "groupId": "com.eclipsesource.j2v8",
+        "artifactId": "j2v8_linux_x86_64",
+        "version": "4.6.0"
+      },
+      "source": "https://repo.maven.apache.org/maven2",
+      "sha256": "5664ef83b026b061275ef0911016c2c7cbd245eea00d78b44e8e32aa38a710ea",
+      "licenses": [
+        {
+          "name": "Eclipse Public License - v 1.0",
+          "url": "https://www.eclipse.org/legal/epl-v10.html"
+        }
+      ]
+    },
+    {
+      "coordinates": {
+        "groupId": "com.eclipsesource.j2v8",
+        "artifactId": "j2v8_win32_x86_64",
+        "version": "4.6.0"
+      },
+      "source": "https://repo.maven.apache.org/maven2",
+      "sha256": "878c8906838bbfbeb1c7782e022596a2e35371323a0a387bb974a6407378f313",
+      "licenses": [
+        {
+          "name": "Eclipse Public License - v 1.0",
+          "url": "https://www.eclipse.org/legal/epl-v10.html"
+        }
+      ]
+    },
+    {
+      "coordinates": {
+        "groupId": "com.eclipsesource.j2v8",
+        "artifactId": "j2v8_win32_x86",
+        "version": "4.6.0"
+      },
+      "source": "https://repo.maven.apache.org/maven2",
+      "sha256": "7adfa333469184edf3aa07340f038e98eb7123151df5a2c1c20748bf14209f28",
+      "licenses": [
+        {
+          "name": "Eclipse Public License - v 1.0",
+          "url": "https://www.eclipse.org/legal/epl-v10.html"
+        }
+      ]
+    },
+    {
+      "coordinates": {
+        "groupId": "org.apache.commons",
+        "artifactId": "commons-exec",
+        "version": "1.3"
+      },
+      "source": "https://repo.maven.apache.org/maven2",
+      "sha256": "cb49812dc1bfb0ea4f20f398bcae1a88c6406e213e67f7524fb10d4f8ad9347b",
+      "licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    },
+    {
+      "coordinates": {
+        "groupId": "org.slf4j",
+        "artifactId": "slf4j-api",
+        "version": "1.7.25"
+      },
+      "source": "https://repo.maven.apache.org/maven2",
+      "sha256": "18c4a0095d5c1da6b817592e767bb23d29dd2f560ad74df75ff3961dbde25b79",
+      "licenses": [
+        {
+          "name": "MIT License",
+          "url": "http://www.opensource.org/licenses/mit-license.php"
+        }
+      ]
+    },
+    {
+      "coordinates": {
+        "groupId": "org.slf4j",
+        "artifactId": "jcl-over-slf4j",
+        "version": "1.7.25"
+      },
+      "source": "https://repo.maven.apache.org/maven2",
+      "sha256": "5e938457e79efcbfb3ab64bc29c43ec6c3b95fffcda3c155f4a86cc320c11e14",
+      "licenses": [
+        {
+          "name": "MIT License",
+          "url": "http://www.opensource.org/licenses/mit-license.php"
+        }
+      ]
+    },
+    {
+      "coordinates": {
+        "groupId": "org.slf4j",
+        "artifactId": "jul-to-slf4j",
+        "version": "1.7.25"
+      },
+      "source": "https://repo.maven.apache.org/maven2",
+      "sha256": "416c5a0c145ad19526e108d44b6bf77b75412d47982cce6ce8d43abdbdbb0fac",
+      "licenses": [
+        {
+          "name": "MIT License",
+          "url": "http://www.opensource.org/licenses/mit-license.php"
+        }
+      ]
+    },
+    {
+      "coordinates": {
+        "groupId": "junit",
+        "artifactId": "junit",
+        "version": "4.12"
+      },
+      "source": "https://repo.maven.apache.org/maven2",
+      "sha256": "59721f0805e223d84b90677887d9ff567dc534d7c502ca903c0c2b17f05c116a",
+      "licenses": [
+        {
+          "name": "Eclipse Public License 1.0",
+          "url": "http://www.eclipse.org/legal/epl-v10.html"
+        }
+      ]
+    },
+    {
+      "coordinates": {
+        "groupId": "com.google.code.findbugs",
+        "artifactId": "jsr305",
+        "version": "1.3.9"
+      },
+      "source": "https://repo.maven.apache.org/maven2",
+      "sha256": "905721a0eea90a81534abb7ee6ef4ea2e5e645fa1def0a5cd88402df1b46c9ed",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    },
+    {
+      "coordinates": {
+        "groupId": "org.checkerframework",
+        "artifactId": "checker-compat-qual",
+        "version": "2.0.0"
+      },
+      "source": "https://repo.maven.apache.org/maven2",
+      "sha256": "a40b2ce6d8551e5b90b1bf637064303f32944d61b52ab2014e38699df573941b",
+      "licenses": [
+        {
+          "name": "GNU General Public License, version 2 (GPL2), with the classpath exception",
+          "url": "http://www.gnu.org/software/classpath/license.html"
+        },
+        {
+          "name": "The MIT License",
+          "url": "http://opensource.org/licenses/MIT"
+        }
+      ]
+    },
+    {
+      "coordinates": {
+        "groupId": "com.google.errorprone",
+        "artifactId": "error_prone_annotations",
+        "version": "2.1.3"
+      },
+      "source": "https://repo.maven.apache.org/maven2",
+      "sha256": "03d0329547c13da9e17c634d1049ea2ead093925e290567e1a364fd6b1fc7ff8",
+      "licenses": [
+        {
+          "name": "Apache 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    },
+    {
+      "coordinates": {
+        "groupId": "com.google.j2objc",
+        "artifactId": "j2objc-annotations",
+        "version": "1.1"
+      },
+      "source": "https://repo.maven.apache.org/maven2",
+      "sha256": "2994a7eb78f2710bd3d3bfb639b2c94e219cedac0d4d084d516e78c16dddecf6",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    },
+    {
+      "coordinates": {
+        "groupId": "org.codehaus.mojo",
+        "artifactId": "animal-sniffer-annotations",
+        "version": "1.14"
+      },
+      "source": "https://repo.maven.apache.org/maven2",
+      "sha256": "2068320bd6bad744c3673ab048f67e30bef8f518996fa380033556600669905d",
+      "licenses": [
+        {
+          "name": "MIT license",
+          "url": "http://www.opensource.org/licenses/mit-license.php"
+        }
+      ]
+    },
+    {
+      "coordinates": {
+        "groupId": "org.hamcrest",
+        "artifactId": "hamcrest-core",
+        "version": "1.3"
+      },
+      "source": "https://repo.maven.apache.org/maven2",
+      "sha256": "66fdef91e9739348df7a096aa384a5685f4e875584cce89386a7a47251c4d8e9",
+      "licenses": [
+        {
+          "name": "New BSD License",
+          "url": "http://www.opensource.org/licenses/bsd-license.php"
+        }
+      ]
+    },
+    {
+      "coordinates": {
+        "groupId": "com.google.code.findbugs",
+        "artifactId": "findbugs",
+        "version": "3.0.1"
+      },
+      "source": "https://repo.maven.apache.org/maven2",
+      "sha256": "3202a410f35e130ebdd31dc5a917fda84066214b845016093c6aa0fdf1a53990",
+      "licenses": [
+        {
+          "name": "GNU Lesser Public License",
+          "url": "http://www.gnu.org/licenses/lgpl.html"
+        }
+      ]
+    },
+    {
+      "coordinates": {
+        "groupId": "net.sourceforge.pmd",
+        "artifactId": "pmd-java",
+        "version": "5.4.1"
+      },
+      "source": "https://repo.maven.apache.org/maven2",
+      "sha256": "7d1d872e065f74abe6afd06259d736071f92439bc44201536e190d7f2c947f7b",
+      "licenses": [
+        {
+          "name": "BSD-style",
+          "url": "http://pmd.sourceforge.net/license.html"
+        }
+      ]
+    },
+    {
+      "coordinates": {
+        "groupId": "com.puppycrawl.tools",
+        "artifactId": "checkstyle",
+        "version": "6.19"
+      },
+      "source": "https://repo.maven.apache.org/maven2",
+      "sha256": "ab1d24a701eb743d54a490de2aeed64f69bd2e6d210815d4f5e2b48102da70eb",
+      "licenses": [
+        {
+          "name": "GNU Lesser General Public License",
+          "url": "http://www.gnu.org/licenses/old-licenses/lgpl-2.1.txt"
+        }
+      ]
+    },
+    {
+      "coordinates": {
+        "groupId": "org.apache.xmlgraphics",
+        "artifactId": "batik-svgrasterizer",
+        "version": "1.9"
+      },
+      "source": "https://repo.maven.apache.org/maven2",
+      "sha256": "64cfdb316883503d400b8908d71257e4c98c0297416c05882e3d495c3d74f256",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    },
+    {
+      "coordinates": {
+        "groupId": "org.apache.xmlgraphics",
+        "artifactId": "batik-awt-util",
+        "version": "1.9"
+      },
+      "source": "https://repo.maven.apache.org/maven2",
+      "sha256": "1c0ceb8c8d4196aa3eac89469fb7066c35324d5d96cfda2ed10de1fe59f480fe",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    },
+    {
+      "coordinates": {
+        "groupId": "org.apache.xmlgraphics",
+        "artifactId": "batik-bridge",
+        "version": "1.9"
+      },
+      "source": "https://repo.maven.apache.org/maven2",
+      "sha256": "2fd345280d9ef45118d92cc668716fdc816ab7d825d1e140ace055e0734d6a56",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    },
+    {
+      "coordinates": {
+        "groupId": "org.apache.xmlgraphics",
+        "artifactId": "batik-transcoder",
+        "version": "1.9"
+      },
+      "source": "https://repo.maven.apache.org/maven2",
+      "sha256": "831a6c629354ba4a88bed681353d4bcb7bd7ade0f0ae5be0445320c64f617276",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    },
+    {
+      "coordinates": {
+        "groupId": "org.apache.xmlgraphics",
+        "artifactId": "batik-util",
+        "version": "1.9"
+      },
+      "source": "https://repo.maven.apache.org/maven2",
+      "sha256": "e2e3034d65a819a5cdb491f39f056a758f90e21a6bb4c3a820017483f35d211e",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    },
+    {
+      "coordinates": {
+        "groupId": "xml-apis",
+        "artifactId": "xml-apis",
+        "version": "1.3.04"
+      },
+      "source": "https://repo.maven.apache.org/maven2",
+      "sha256": "d404aa881eb9c5f7a4fb546e84ea11506cd417a72b5972e88eff17f43f9f8a64",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    },
+    {
+      "coordinates": {
+        "groupId": "commons-io",
+        "artifactId": "commons-io",
+        "version": "1.3.1"
+      },
+      "source": "https://repo.maven.apache.org/maven2",
+      "sha256": "3307319ddc221f1b23e8a1445aef10d2d2308e0ec46977b3f17cbb15c0ef335b",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "/LICENSE.txt"
+        }
+      ]
+    },
+    {
+      "coordinates": {
+        "groupId": "commons-logging",
+        "artifactId": "commons-logging",
+        "version": "1.0.4"
+      },
+      "source": "https://repo.maven.apache.org/maven2",
+      "sha256": "e94af49749384c11f5aa50e8d0f5fe679be771295b52030338d32843c980351e",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "/LICENSE.txt"
+        }
+      ]
+    },
+    {
+      "coordinates": {
+        "groupId": "net.jcip",
+        "artifactId": "jcip-annotations",
+        "version": "1.0"
+      },
+      "source": "https://repo.maven.apache.org/maven2",
+      "sha256": "be5805392060c71474bf6c9a67a099471274d30b83eef84bfc4e0889a4f1dcc0"
+    },
+    {
+      "coordinates": {
+        "groupId": "com.google.code.findbugs",
+        "artifactId": "bcel-findbugs",
+        "version": "6.0"
+      },
+      "source": "https://repo.maven.apache.org/maven2",
+      "sha256": "29eb9628f5c0eddf74b38f0fe3e63e45ad40ff3ba9fb4462eabcafe28787afd4",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    },
+    {
+      "coordinates": {
+        "groupId": "com.google.code.findbugs",
+        "artifactId": "jFormatString",
+        "version": "2.0.1"
+      },
+      "source": "https://repo.maven.apache.org/maven2",
+      "sha256": "212ddd334b08ce2692fed1c5455e9c263db15f84641c253d75b8d9158fa6634b",
+      "licenses": [
+        {
+          "name": "GNU Lesser Public License",
+          "url": "http://www.gnu.org/licenses/lgpl.html"
+        }
+      ]
+    },
+    {
+      "coordinates": {
+        "groupId": "dom4j",
+        "artifactId": "dom4j",
+        "version": "1.6.1"
+      },
+      "source": "https://repo.maven.apache.org/maven2",
+      "sha256": "593552ffea3c5823c6602478b5002a7c525fd904a3c44f1abe4065c22edfac73"
+    },
+    {
+      "coordinates": {
+        "groupId": "org.ow2.asm",
+        "artifactId": "asm-debug-all",
+        "version": "5.0.2"
+      },
+      "source": "https://repo.maven.apache.org/maven2",
+      "sha256": "197624b09f50d166dc0c06e448950ec40b282b7c22d676b89480041c26e8fbd7",
+      "licenses": [
+        {
+          "name": "BSD",
+          "url": "http://asm.objectweb.org/license.html"
+        }
+      ]
+    },
+    {
+      "coordinates": {
+        "groupId": "org.ow2.asm",
+        "artifactId": "asm-commons",
+        "version": "5.0.2"
+      },
+      "source": "https://repo.maven.apache.org/maven2",
+      "sha256": "6f747b30355ed069a76ee2c0dd8621e5b67ed187b897409bc594e9217448900d",
+      "licenses": [
+        {
+          "name": "BSD",
+          "url": "http://asm.objectweb.org/license.html"
+        }
+      ]
+    },
+    {
+      "coordinates": {
+        "groupId": "commons-lang",
+        "artifactId": "commons-lang",
+        "version": "2.6"
+      },
+      "source": "https://repo.maven.apache.org/maven2",
+      "sha256": "50f11b09f877c294d56f24463f47d28f929cf5044f648661c0f0cfbae9a2f49c",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    },
+    {
+      "coordinates": {
+        "groupId": "com.apple",
+        "artifactId": "AppleJavaExtensions",
+        "version": "1.4"
+      },
+      "source": "https://repo.maven.apache.org/maven2",
+      "sha256": "5c46876715c80a166849efe7f2de54aaacafc9f33eb33732a0b6dfc6552cb0c2",
+      "licenses": [
+        {
+          "name": "Apple License",
+          "url": "http://developer.apple.com/library/mac/#samplecode/AppleJavaExtensions/Listings/README_txt.html#//apple_ref/doc/uid/DTS10000677-README_txt-DontLinkElementID_3"
+        }
+      ]
+    },
+    {
+      "coordinates": {
+        "groupId": "jaxen",
+        "artifactId": "jaxen",
+        "version": "1.1.6"
+      },
+      "source": "https://repo.maven.apache.org/maven2",
+      "sha256": "5ac9c74bbb3964b34a886ba6b1b6c0b0dc3ebeebc1dc4a44942a76634490b3eb"
+    },
+    {
+      "coordinates": {
+        "groupId": "net.java.dev.javacc",
+        "artifactId": "javacc",
+        "version": "5.0"
+      },
+      "source": "https://repo.maven.apache.org/maven2",
+      "sha256": "71113161bc8cf6641515541c2818028b87c78ec2e8ffaa75317686ee08967b89",
+      "licenses": [
+        {
+          "name": "Berkeley Software Distribution (BSD) License",
+          "url": "http://www.opensource.org/licenses/bsd-license.html"
+        }
+      ]
+    },
+    {
+      "coordinates": {
+        "groupId": "net.sourceforge.pmd",
+        "artifactId": "pmd-core",
+        "version": "5.4.1"
+      },
+      "source": "https://repo.maven.apache.org/maven2",
+      "sha256": "657481a69098f55cebc90751c33479f569d6a44953bf684fe8502478b67068d2",
+      "licenses": [
+        {
+          "name": "BSD-style",
+          "url": "http://pmd.sourceforge.net/license.html"
+        }
+      ]
+    },
+    {
+      "coordinates": {
+        "groupId": "net.sourceforge.saxon",
+        "artifactId": "saxon",
+        "version": "9.1.0.8"
+      },
+      "source": "https://repo.maven.apache.org/maven2",
+      "sha256": "f3dcde81066c75db4ffca341d543555dbbbba7fff7ba6d1c2e7de1101dea394a",
+      "licenses": [
+        {
+          "name": "Mozilla Public License Version 1.0",
+          "url": "http://www.mozilla.org/MPL/MPL-1.0.txt"
+        }
+      ]
+    },
+    {
+      "coordinates": {
+        "groupId": "org.ow2.asm",
+        "artifactId": "asm",
+        "version": "5.0.4"
+      },
+      "source": "https://repo.maven.apache.org/maven2",
+      "sha256": "896618ed8ae62702521a78bc7be42b7c491a08e6920a15f89a3ecdec31e9a220",
+      "licenses": [
+        {
+          "name": "BSD",
+          "url": "http://asm.objectweb.org/license.html"
+        }
+      ]
+    },
+    {
+      "coordinates": {
+        "groupId": "antlr",
+        "artifactId": "antlr",
+        "version": "2.7.7"
+      },
+      "source": "https://repo.maven.apache.org/maven2",
+      "sha256": "88fbda4b912596b9f56e8e12e580cc954bacfb51776ecfddd3e18fc1cf56dc4c",
+      "licenses": [
+        {
+          "name": "BSD License",
+          "url": "http://www.antlr.org/license.html"
+        }
+      ]
+    },
+    {
+      "coordinates": {
+        "groupId": "org.antlr",
+        "artifactId": "antlr4-runtime",
+        "version": "4.5.3"
+      },
+      "source": "https://repo.maven.apache.org/maven2",
+      "sha256": "93bca08ec995caeaaf60bdf80035a0be8507fcdabd3c2618fd8c5aab4444a752",
+      "licenses": [
+        {
+          "name": "The BSD License",
+          "url": "http://www.antlr.org/license.html"
+        }
+      ]
+    },
+    {
+      "coordinates": {
+        "groupId": "commons-beanutils",
+        "artifactId": "commons-beanutils",
+        "version": "1.9.2"
+      },
+      "source": "https://repo.maven.apache.org/maven2",
+      "sha256": "23729e3a2677ed5fb164ec999ba3fcdde3f8460e5ed086b6a43d8b5d46998d42",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    },
+    {
+      "coordinates": {
+        "groupId": "commons-collections",
+        "artifactId": "commons-collections",
+        "version": "3.2.2"
+      },
+      "source": "https://repo.maven.apache.org/maven2",
+      "sha256": "eeeae917917144a68a741d4c0dff66aa5c5c5fd85593ff217bced3fc8ca783b8",
+      "licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    },
+    {
+      "coordinates": {
+        "groupId": "commons-cli",
+        "artifactId": "commons-cli",
+        "version": "1.3.1"
+      },
+      "source": "https://repo.maven.apache.org/maven2",
+      "sha256": "3a2f057041aa6a8813f5b59b695f726c5e85014a703d208d7e1689098e92d8c0",
+      "licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    },
+    {
+      "coordinates": {
+        "groupId": "org.apache.xmlgraphics",
+        "artifactId": "batik-parser",
+        "version": "1.9"
+      },
+      "source": "https://repo.maven.apache.org/maven2",
+      "sha256": "6561a749c36fdd8865b7f68dab7fc3727793c92e80004362ac76e92b9c751e91",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    },
+    {
+      "coordinates": {
+        "groupId": "org.apache.xmlgraphics",
+        "artifactId": "batik-anim",
+        "version": "1.9"
+      },
+      "source": "https://repo.maven.apache.org/maven2",
+      "sha256": "75560aaaed8019d881419bedc3250fd9fb4467247d3262a9bde915bb1429bc77",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    },
+    {
+      "coordinates": {
+        "groupId": "org.apache.xmlgraphics",
+        "artifactId": "batik-css",
+        "version": "1.9"
+      },
+      "source": "https://repo.maven.apache.org/maven2",
+      "sha256": "5fde81a04bb77a1b6e203971bb27f3d138ba2602bbb8c86fcb3e2f137984769e",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    },
+    {
+      "coordinates": {
+        "groupId": "org.apache.xmlgraphics",
+        "artifactId": "batik-dom",
+        "version": "1.9"
+      },
+      "source": "https://repo.maven.apache.org/maven2",
+      "sha256": "d909ffd8964f8a2377b19e8f6eb84daac940256c71fa01a116fbcb337b8b0eb4",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    },
+    {
+      "coordinates": {
+        "groupId": "org.apache.xmlgraphics",
+        "artifactId": "batik-ext",
+        "version": "1.9"
+      },
+      "source": "https://repo.maven.apache.org/maven2",
+      "sha256": "eebbe3d657c0ca54b6d223ca93bf5216a3d5f30c7018d9d56e12dbb5e3c0a510",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    },
+    {
+      "coordinates": {
+        "groupId": "org.apache.xmlgraphics",
+        "artifactId": "batik-gvt",
+        "version": "1.9"
+      },
+      "source": "https://repo.maven.apache.org/maven2",
+      "sha256": "d73ad203d33318b67f0786a53ac955746c81b9815b718744d482d518d3309065",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    },
+    {
+      "coordinates": {
+        "groupId": "org.apache.xmlgraphics",
+        "artifactId": "batik-script",
+        "version": "1.9"
+      },
+      "source": "https://repo.maven.apache.org/maven2",
+      "sha256": "dc1a21eda06c9d8ea959ba04c2a5847dbf30da720ec85e6293e8e219a967b451",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    },
+    {
+      "coordinates": {
+        "groupId": "org.apache.xmlgraphics",
+        "artifactId": "batik-svg-dom",
+        "version": "1.9"
+      },
+      "source": "https://repo.maven.apache.org/maven2",
+      "sha256": "f574c3db0575ea3cd66ff77af63f8fbf4241505e22f1fe873695bc7ccbee1b7e",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    },
+    {
+      "coordinates": {
+        "groupId": "org.apache.xmlgraphics",
+        "artifactId": "batik-xml",
+        "version": "1.9"
+      },
+      "source": "https://repo.maven.apache.org/maven2",
+      "sha256": "c0b5439bdae38d924ce6d7d8209cad586f2026e6101e596ed95f75169b5b46d4",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    },
+    {
+      "coordinates": {
+        "groupId": "xalan",
+        "artifactId": "xalan",
+        "version": "2.7.2"
+      },
+      "source": "https://repo.maven.apache.org/maven2",
+      "sha256": "a44bd80e82cb0f4cfac0dac8575746223802514e3cec9dc75235bc0de646af14",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    },
+    {
+      "coordinates": {
+        "groupId": "xml-apis",
+        "artifactId": "xml-apis-ext",
+        "version": "1.3.04"
+      },
+      "source": "https://repo.maven.apache.org/maven2",
+      "sha256": "d0b4887dc34d57de49074a58affad439a013d0baffa1a8034f8ef2a5ea191646",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    },
+    {
+      "coordinates": {
+        "groupId": "org.apache.xmlgraphics",
+        "artifactId": "batik-svggen",
+        "version": "1.9"
+      },
+      "source": "https://repo.maven.apache.org/maven2",
+      "sha256": "6c14282c2272e288b5cad8c0978d627334f7f7b16d2251cc3faea749cfc4b4b0",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    },
+    {
+      "coordinates": {
+        "groupId": "org.apache.xmlgraphics",
+        "artifactId": "batik-constants",
+        "version": "1.9"
+      },
+      "source": "https://repo.maven.apache.org/maven2",
+      "sha256": "daf3ef05da7497fd07d9b6b09daac278055bb8baa80bd469a7b2dcc72aa91354",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    },
+    {
+      "coordinates": {
+        "groupId": "org.apache.xmlgraphics",
+        "artifactId": "batik-i18n",
+        "version": "1.9"
+      },
+      "source": "https://repo.maven.apache.org/maven2",
+      "sha256": "643ca290f5eb924578e48ec3d8a6b1639688768942dbee20ced68fed2bb2c9cc",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    },
+    {
+      "coordinates": {
+        "groupId": "com.beust",
+        "artifactId": "jcommander",
+        "version": "1.48"
+      },
+      "source": "https://repo.maven.apache.org/maven2",
+      "sha256": "a7313fcfde070930e40ec79edf3c5948cf34e4f0d25cb3a09f9963d8bdd84113",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    },
+    {
+      "coordinates": {
+        "groupId": "org.apache.commons",
+        "artifactId": "commons-lang3",
+        "version": "3.4"
+      },
+      "source": "https://repo.maven.apache.org/maven2",
+      "sha256": "734c8356420cc8e30c795d64fd1fcd5d44ea9d90342a2cc3262c5158fbc6d98b",
+      "licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    },
+    {
+      "coordinates": {
+        "groupId": "xalan",
+        "artifactId": "serializer",
+        "version": "2.7.2"
+      },
+      "source": "https://repo.maven.apache.org/maven2",
+      "sha256": "e8f5b4340d3b12a0cfa44ac2db4be4e0639e479ae847df04c4ed8b521734bb4a",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    }
+  ],
+  "testPackages": [
+    {
+      "coordinates": {
+        "groupId": "junit",
+        "artifactId": "junit",
+        "version": "4.12"
+      },
+      "source": "https://repo.maven.apache.org/maven2",
+      "sha256": "59721f0805e223d84b90677887d9ff567dc534d7c502ca903c0c2b17f05c116a",
+      "licenses": [
+        {
+          "name": "Eclipse Public License 1.0",
+          "url": "http://www.eclipse.org/legal/epl-v10.html"
+        }
+      ]
+    },
+    {
+      "coordinates": {
+        "groupId": "org.slf4j",
+        "artifactId": "slf4j-simple",
+        "version": "1.7.25"
+      },
+      "source": "https://repo.maven.apache.org/maven2",
+      "sha256": "0966e86fffa5be52d3d9e7b89dd674d98a03eed0a454fbaf7c1bd9493bd9d874",
+      "licenses": [
+        {
+          "name": "MIT License",
+          "url": "http://www.opensource.org/licenses/mit-license.php"
+        }
+      ]
+    },
+    {
+      "coordinates": {
+        "groupId": "org.hamcrest",
+        "artifactId": "hamcrest-core",
+        "version": "1.3"
+      },
+      "source": "https://repo.maven.apache.org/maven2",
+      "sha256": "66fdef91e9739348df7a096aa384a5685f4e875584cce89386a7a47251c4d8e9",
+      "licenses": [
+        {
+          "name": "New BSD License",
+          "url": "http://www.opensource.org/licenses/bsd-license.php"
+        }
+      ]
+    },
+    {
+      "coordinates": {
+        "groupId": "org.slf4j",
+        "artifactId": "slf4j-api",
+        "version": "1.7.25"
+      },
+      "source": "https://repo.maven.apache.org/maven2",
+      "sha256": "18c4a0095d5c1da6b817592e767bb23d29dd2f560ad74df75ff3961dbde25b79",
+      "licenses": [
+        {
+          "name": "MIT License",
+          "url": "http://www.opensource.org/licenses/mit-license.php"
+        }
+      ]
+    }
+  ]
+}

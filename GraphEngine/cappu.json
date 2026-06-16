@@ -1,0 +1,26 @@
+{
+  "groupId": "com.example",
+  "artifactId": "my-library",
+  "version": "1.0.0",
+
+  "license": "MIT",
+
+  "compilerOptions": {
+    "output": "jar"
+  },
+
+  "dependencies": {
+    "implementation": {
+      "guru.nidi:graphviz-java": "0.2.2",
+      "com.google.guava:guava": "24.0-jre",
+      "org.danilopianini:gson-extras": "0.2.1",
+      "org.sdmlib:SDMLib": "2.2.1092",
+      "de.uniks:NetworkParser": "4.6.1013",
+      "com.google.code.gson:gson": "2.14.0"
+    },
+    "testImplementation": {
+      "junit:junit": "4.12",
+      "org.slf4j:slf4j-simple": "1.7.25"
+    }
+  }
+}
